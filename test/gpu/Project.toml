@@ -10,7 +10,7 @@ RecursiveArrayTools = "731186ca-8d62-57ce-b412-fbd966d074cd"
 
 [compat]
 Adapt = "4"
-CUDA = "5"
+CUDA = "5, 6"
 ComponentArrays = "0.15"
 DiffEqBase = "6.182"
 FastBroadcast = "0.3"
