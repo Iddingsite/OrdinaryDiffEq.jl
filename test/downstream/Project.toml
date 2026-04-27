@@ -10,7 +10,7 @@ StochasticDiffEq = "789caeaf-c7a9-5a7d-9973-96adeb23e2a0"
 
 [compat]
 DDEProblemLibrary = "0.1"
-DelayDiffEq = "5.42"
+DelayDiffEq = "5.42, 6"
 Enzyme = "0.13"
 Measurements = "2.9"
 Mooncake = "0.4"
